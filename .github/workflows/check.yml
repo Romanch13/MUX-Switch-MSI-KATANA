@@ -14,7 +14,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: '8.0.x'
+          global-json-file: global.json
       - name: Build and simulate without MSI binaries
         shell: pwsh
         run: ./tools/Test-Source.ps1
