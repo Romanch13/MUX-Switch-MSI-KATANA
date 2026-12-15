@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup>
+<TargetFramework>net8.0-windows10.0.19041.0</TargetFramework><OutputType>WinExe</OutputType>
+<ImplicitUsings>enable</ImplicitUsings><UseWindowsForms>true</UseWindowsForms>
+<Version>6.9.8</Version><ApplicationIcon>Katana.ico</ApplicationIcon><ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+<RuntimeIdentifier>win-x64</RuntimeIdentifier><SelfContained>true</SelfContained>
+<PublishSingleFile>true</PublishSingleFile><IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+<DebugType>none</DebugType><NuGetAudit>false</NuGetAudit>
+</PropertyGroup>
+<ItemGroup><PackageReference Include="Microsoft.Diagnostics.Tracing.TraceEvent" Version="3.1.21" /><PackageReference Include="NAudio.Wasapi" Version="2.2.1" /><PackageReference Include="System.Management" Version="8.0.0" /></ItemGroup><ItemGroup><None Update="MSI\*.dll" CopyToOutputDirectory="PreserveNewest" ExcludeFromSingleFile="true" /></ItemGroup><ItemGroup><EmbeddedResource Include="Katana.ico" LogicalName="Katana.ico" /></ItemGroup><ItemGroup><FrameworkReference Include="Microsoft.WindowsDesktop.App" /><None Update="Mystic Light\*.dll" CopyToOutputDirectory="PreserveNewest" ExcludeFromSingleFile="true" /></ItemGroup><ItemGroup><EmbeddedResource Include="Fonts\*.ttf" LogicalName="%(Filename)%(Extension)" /><EmbeddedResource Include="Fonts\OFL.txt" LogicalName="Nunito-OFL.txt" /></ItemGroup></Project>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
